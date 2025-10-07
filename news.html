@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News & Events - Prestige Publications</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="news.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-brand">
+                    <h2>Prestige Publications</h2>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="books.html">Books</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="submissions.html">For Authors</a></li>
+                    <li><a href="news.html" class="active">News & Events</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li class="cart-icon">
+                        <a href="cart.html">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="cart-count">0</span>
+                        </a>
+                    </li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>News & Events</h1>
+            <p>Stay updated with the latest from Prestige Publications, our authors, and the literary world</p>
+        </div>
+    </section>
+
+    <!-- Featured Post -->
+    <section class="featured-post">
+        <div class="container">
+            <div class="featured-content">
+                <div class="featured-image">
+                    <img src="_artsopolis_250324429.jpg" alt="Featured Blog Post">
+                    <div class="featured-badge">Featured</div>
+                </div>
+                <div class="featured-text">
+                    <span class="post-category">Author Spotlight</span>
+                    <h2>Sarah Johnson Wins National Book Award for "The Silent Echo"</h2>
+                    <p class="post-excerpt">In a stunning achievement, debut author Sarah Johnson has been awarded the prestigious National Book Award for Fiction. Her novel "The Silent Echo" has captivated readers and critics alike with its masterful storytelling...</p>
+                    <div class="post-meta">
+                        <span class="post-date"><i class="far fa-calendar"></i> November 15, 2023</span>
+                        <span class="post-author"><i class="far fa-user"></i> By Editorial Team</span>
+                        <span class="post-read-time"><i class="far fa-clock"></i> 5 min read</span>
+                    </div>
+                    <a href="#" class="btn btn-primary">Read Full Story</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <section class="news-main">
+        <div class="container">
+            <div class="content-grid">
+                <!-- Blog Posts Column -->
+                <div class="blog-column">
+                    <div class="section-header">
+                        <h2>Latest Blog Posts</h2>
+                        <p>Insights, interviews, and literary discussions</p>
+                    </div>
+
+                    <div class="blog-filters">
+                        <button class="filter-btn active" data-filter="all">All Posts</button>
+                        <button class="filter-btn" data-filter="authors">Author Interviews</button>
+                        <button class="filter-btn" data-filter="writing">Writing Tips</button>
+                        <button class="filter-btn" data-filter="industry">Industry News</button>
+                        <button class="filter-btn" data-filter="reviews">Book Reviews</button>
+                    </div>
+
+                    <div class="blog-posts" id="blogPosts">
+                        <!-- Blog posts will be loaded here dynamically -->
+                    </div>
+
+                    <div class="load-more">
+                        <button class="btn btn-outline" id="loadMoreBtn">
+                            <i class="fas fa-plus"></i> Load More Posts
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Sidebar -->
+                <div class="sidebar">
+                    <!-- Events Calendar -->
+                    <div class="sidebar-widget">
+                        <h3>Events Calendar</h3>
+                        <div class="calendar-widget">
+                            <div class="calendar-header">
+                                <button id="prevMonth"><i class="fas fa-chevron-left"></i></button>
+                                <h4 id="currentMonth">December 2023</h4>
+                                <button id="nextMonth"><i class="fas fa-chevron-right"></i></button>
+                            </div>
+                            <div class="calendar-grid" id="calendarGrid">
+                                <!-- Calendar will be generated dynamically -->
+                            </div>
+                        </div>
+                        
+                        <div class="upcoming-events">
+                            <h4>Upcoming Events</h4>
+                            <div class="events-list" id="eventsList">
+                                <!-- Events will be loaded dynamically -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Press Releases -->
+                    <div class="sidebar-widget">
+                        <h3>Press Releases</h3>
+                        <div class="press-releases">
+                            <div class="press-item">
+                                <span class="press-date">Nov 10, 2023</span>
+                                <h4>New Publishing Partnership Announced</h4>
+                                <p>Prestige Publications partners with Global Literature Foundation to promote international authors.</p>
+                                <a href="#" class="read-more">Read Release</a>
+                            </div>
+                            <div class="press-item">
+                                <span class="press-date">Oct 28, 2023</span>
+                                <h4>Quarterly Bestseller List</h4>
+                                <p>Three Prestige titles make NY Times Bestseller list for Q3 2023.</p>
+                                <a href="#" class="read-more">Read Release</a>
+                            </div>
+                            <div class="press-item">
+                                <span class="press-date">Oct 15, 2023</span>
+                                <h4>Literary Award Nominations</h4>
+                                <p>Five authors receive nominations for major literary awards.</p>
+                                <a href="#" class="read-more">Read Release</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Newsletter Signup -->
+                    <div class="sidebar-widget newsletter-widget">
+                        <h3>Stay Updated</h3>
+                        <p>Get the latest news and event invitations delivered to your inbox.</p>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="Your email address" required>
+                            <button type="submit" class="btn btn-primary">Subscribe</button>
+                        </form>
+                        <small>No spam, unsubscribe at any time</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Press & News Section -->
+    <section class="press-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Press & Media Coverage</h2>
+                <p>What others are saying about Prestige Publications and our authors</p>
+            </div>
+
+            <div class="press-coverage">
+                <div class="coverage-grid">
+                    <div class="coverage-item">
+                        <div class="coverage-logo">
+                            <i class="fas fa-newspaper"></i>
+                            <span>NY Times</span>
+                        </div>
+                        <div class="coverage-content">
+                            <h4>"A New Force in Literary Publishing"</h4>
+                            <p>"Prestige Publications has quickly established itself as a home for serious literary fiction that also achieves commercial success."</p>
+                            <span class="coverage-date">November 8, 2023</span>
+                        </div>
+                    </div>
+
+                    <div class="coverage-item">
+                        <div class="coverage-logo">
+                            <i class="fas fa-book-open"></i>
+                            <span>Publisher's Weekly</span>
+                        </div>
+                        <div class="coverage-content">
+                            <h4>Starred Review: "The Silent Echo"</h4>
+                            <p>"Sarah Johnson's debut novel is a masterclass in suspense and character development. A remarkable achievement from a promising new voice."</p>
+                            <span class="coverage-date">October 25, 2023</span>
+                        </div>
+                    </div>
+
+                    <div class="coverage-item">
+                        <div class="coverage-logo">
+                            <i class="fas fa-tv"></i>
+                            <span>Literary Review</span>
+                        </div>
+                        <div class="coverage-content">
+                            <h4>Interview with Michael Chen</h4>
+                            <p>"The fantasy author discusses world-building, character development, and the challenges of writing epic fantasy in the modern age."</p>
+                            <span class="coverage-date">October 12, 2023</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Gallery -->
+    <section class="events-gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2>Recent Events</h2>
+                <p>Highlights from our author readings, book launches, and literary festivals</p>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="_artsopolis_250324718.jpg" alt="Book Launch Event">
+                    <div class="gallery-caption">
+                        <h4>NYC Book Launch</h4>
+                        <p>Sarah Johnson celebrates "The Silent Echo"</p>
+                        <span class="event-date">Nov 5, 2023</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="_artsopolis_58510438.jpg" alt="Author Reading">
+                    <div class="gallery-caption">
+                        <h4>Author Reading</h4>
+                        <p>Michael Chen at Literary Arts Festival</p>
+                        <span class="event-date">Oct 28, 2023</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="_artsopolis_250324718.jpg" alt="Writing Workshop">
+                    <div class="gallery-caption">
+                        <h4>Writing Workshop</h4>
+                        <p>Elena Rodriguez leads character development masterclass</p>
+                        <span class="event-date">Oct 15, 2023</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="_artsopolis_58510512.jpg" alt="Award Ceremony">
+                    <div class="gallery-caption">
+                        <h4>Award Ceremony</h4>
+                        <p>National Book Awards Gala</p>
+                        <span class="event-date">Nov 15, 2023</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-content">
+                <div class="newsletter-text">
+                    <h2>Never Miss an Update</h2>
+                    <p>Subscribe to our newsletter for author interviews, event invitations, and exclusive content.</p>
+                    <div class="newsletter-features">
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Monthly author spotlights</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Event announcements</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Writing tips and resources</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="newsletter-form">
+                    <form class="subscribe-form">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                            <input type="email" placeholder="Your Email" required>
+                            <button type="submit" class="btn btn-primary">Subscribe Now</button>
+                        </div>
+                        <div class="form-notice">
+                            <p><i class="fas fa-shield-alt"></i> We respect your privacy. Unsubscribe at any time.</p>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Prestige Publications</h3>
+                    <p>Bringing exceptional stories to readers worldwide since 1995.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="books.html">Books</a></li>
+                        <li><a href="authors.html">Authors</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="news.html">News & Events</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Information</h4>
+                    <ul>
+                        <li><a href="submissions.html">Submission Guidelines</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Us</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Literary Ave, New York, NY</p>
+                    <p><i class="fas fa-phone"></i> (555) 123-4567</p>
+                    <p><i class="fas fa-envelope"></i> info@prestigepubs.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Prestige Publications. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Create Post Modal -->
+    <div class="modal-overlay" id="createPostModal" style="display: none;">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Create New Post</h3>
+                <button class="modal-close" id="closeModal">&times;</button>
+            </div>
+            <form class="create-post-form" id="createPostForm">
+                <div class="form-group">
+                    <label for="postTitle">Post Title *</label>
+                    <input type="text" id="postTitle" name="postTitle" required maxlength="100">
+                    <span class="char-count"><span id="titleCount">0</span>/100</span>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="postCategory">Category *</label>
+                        <select id="postCategory" name="postCategory" required>
+                            <option value="">Select Category</option>
+                            <option value="authors">Author Interview</option>
+                            <option value="writing">Writing Tips</option>
+                            <option value="industry">Industry News</option>
+                            <option value="reviews">Book Review</option>
+                            <option value="events">Event Coverage</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="postAuthor">Author Name *</label>
+                        <input type="text" id="postAuthor" name="postAuthor" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="postExcerpt">Excerpt *</label>
+                    <textarea id="postExcerpt" name="postExcerpt" rows="3" required maxlength="200" placeholder="Brief description of your post..."></textarea>
+                    <span class="char-count"><span id="excerptCount">0</span>/200</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="postContent">Full Content *</label>
+                    <textarea id="postContent" name="postContent" rows="6" required placeholder="Write your full post content here..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="postImage">Featured Image URL</label>
+                    <input type="url" id="postImage" name="postImage" placeholder="https://example.com/image.jpg">
+                    <small>Leave empty to use default book image</small>
+                </div>
+
+                <div class="form-group">
+                    <label for="postTags">Tags</label>
+                    <input type="text" id="postTags" name="postTags" placeholder="Separate tags with commas">
+                    <small>E.g., publishing, authors, writing-tips</small>
+                </div>
+
+                <div class="form-actions">
+                    <button type="button" class="btn btn-outline" id="cancelPost">Cancel</button>
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-plus"></i> Create Post
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Create Post FAB -->
+    <button class="fab" id="createPostFab" title="Create New Post">
+        <i class="fas fa-plus"></i>
+    </button>
+
+    <script src="script.js"></script>
+    <script src="news.js"></script>
+</body>
+</html>

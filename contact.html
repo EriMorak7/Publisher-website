@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Prestige Publications</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-brand">
+                    <h2>Prestige Publications</h2>
+                </div>
+               <!-- In the navigation menu, add cart icon -->
+<ul class="nav-menu">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="books.html" class="active">Books</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="submissions.html">For Authors</a></li>
+    <li><a href="news.html">News & Events</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <!-- Add this cart icon -->
+    <li class="cart-icon">
+        <a href="cart.html">
+            <i class="fas fa-shopping-cart"></i>
+            <span class="cart-count">0</span>
+        </a>
+    </li>
+</ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p>We'd love to hear from you. Get in touch with our team for any inquiries.</p>
+        </div>
+    </section>
+
+    <!-- Contact Main Section -->
+    <section class="contact-main">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Form -->
+                <div class="contact-form-section">
+                    <h2>Send Us a Message</h2>
+                    <p>Fill out the form below and we'll get back to you within 24-48 hours.</p>
+                    
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="inquiryType">Purpose of Inquiry *</label>
+                            <select id="inquiryType" name="inquiryType" required>
+                                <option value="">Select a category</option>
+                                <option value="general">General Information</option>
+                                <option value="submissions">Manuscript Submissions</option>
+                                <option value="author">Author Support</option>
+                                <option value="rights">Rights & Permissions</option>
+                                <option value="marketing">Marketing & Publicity</option>
+                                <option value="events">Events & Appearances</option>
+                                <option value="careers">Careers & Internships</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">First Name *</label>
+                                <input type="text" id="firstName" name="firstName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Last Name *</label>
+                                <input type="text" id="lastName" name="lastName" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="company">Company / Organization</label>
+                            <input type="text" id="company" name="company">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject *</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" rows="6" required placeholder="Please provide detailed information about your inquiry..."></textarea>
+                        </div>
+
+                        <div class="form-group checkbox-group">
+                            <input type="checkbox" id="newsletter" name="newsletter">
+                            <label for="newsletter">Subscribe to our newsletter for updates on new releases and events</label>
+                        </div>
+
+                        <div class="form-submit">
+                            <button type="submit" class="btn btn-primary btn-large">
+                                <i class="fas fa-paper-plane"></i> Send Message
+                            </button>
+                            <p class="form-note">* Required fields</p>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Contact Information -->
+                <div class="contact-info-section">
+                    <div class="contact-info-card">
+                        <h2>Get in Touch</h2>
+                        <p>Choose the appropriate contact method for your specific needs.</p>
+
+                        <!-- Department Contacts -->
+                        <div class="department-contacts">
+                            <div class="department-group">
+                                <h3><i class="fas fa-book-open"></i> Editorial & Submissions</h3>
+                                <div class="contact-method">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-envelope"></i>
+                                    </div>
+                                    <div class="contact-details">
+                                        <h4>Manuscript Submissions</h4>
+                                        <a href="mailto:submissions@prestigepubs.com">submissions@prestigepubs.com</a>
+                                        <p>For authors submitting manuscripts or query letters</p>
+                                    </div>
+                                </div>
+
+                                <div class="contact-method">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-user-edit"></i>
+                                    </div>
+                                    <div class="contact-details">
+                                        <h4>Author Relations</h4>
+                                        <a href="mailto:authors@prestigepubs.com">authors@prestigepubs.com</a>
+                                        <p>Support for current Prestige authors</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="department-group">
+                                <h3><i class="fas fa-shopping-cart"></i> Sales & Distribution</h3>
+                                <div class="contact-method">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-store"></i>
+                                    </div>
+                                    <div class="contact-details">
+                                        <h4>Bookstore Orders</h4>
+                                        <a href="mailto:orders@prestigepubs.com">orders@prestigepubs.com</a>
+                                        <p>For retailers and bookstores</p>
+                                    </div>
+                                </div>
+
+                                <div class="contact-method">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-globe"></i>
+                                    </div>
+                                    <div class="contact-details">
+                                        <h4>International Rights</h4>
+                                        <a href="mailto:rights@prestigepubs.com">rights@prestigepubs.com</a>
+                                        <p>Translation and foreign rights inquiries</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="department-group">
+                                <h3><i class="fas fa-bullhorn"></i> Marketing & Publicity</h3>
+                                <div class="contact-method">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-newspaper"></i>
+                                    </div>
+                                    <div class="contact-details">
+                                        <h4>Media Inquiries</h4>
+                                        <a href="mailto:press@prestigepubs.com">press@prestigepubs.com</a>
+                                        <p>For journalists and media professionals</p>
+                                    </div>
+                                </div>
+
+                                <div class="contact-method">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-calendar-alt"></i>
+                                    </div>
+                                    <div class="contact-details">
+                                        <h4>Events & Appearances</h4>
+                                        <a href="mailto:events@prestigepubs.com">events@prestigepubs.com</a>
+                                        <p>Book signings, readings, and author events</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="department-group">
+                                <h3><i class="fas fa-users"></i> General Inquiries</h3>
+                                <div class="contact-method">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-info-circle"></i>
+                                    </div>
+                                    <div class="contact-details">
+                                        <h4>General Information</h4>
+                                        <a href="mailto:info@prestigepubs.com">info@prestigepubs.com</a>
+                                        <p>All other general inquiries</p>
+                                    </div>
+                                </div>
+
+                                <div class="contact-method">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-briefcase"></i>
+                                    </div>
+                                    <div class="contact-details">
+                                        <h4>Careers</h4>
+                                        <a href="mailto:careers@prestigepubs.com">careers@prestigepubs.com</a>
+                                        <p>Employment and internship opportunities</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Response Time Info -->
+                        <div class="response-info">
+                            <h4><i class="fas fa-clock"></i> Response Times</h4>
+                            <ul>
+                                <li><strong>General Inquiries:</strong> 24-48 hours</li>
+                                <li><strong>Manuscript Submissions:</strong> 4-6 weeks</li>
+                                <li><strong>Author Support:</strong> 1-2 business days</li>
+                                <li><strong>Urgent Matters:</strong> Please call our main line</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Office Location & Social Media -->
+    <section class="office-social">
+        <div class="container">
+            <div class="office-social-grid">
+                <!-- Office Location -->
+                <div class="office-location">
+                    <h2>Visit Our Office</h2>
+                    <div class="location-card">
+                        <div class="location-map">
+                            <div class="map-placeholder">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <p>Interactive Map</p>
+                                <small>123 Literary Avenue, New York, NY 10001</small>
+                            </div>
+                        </div>
+                        <div class="location-details">
+                            <h3>Prestige Publications Headquarters</h3>
+                            <div class="address">
+                                <p><strong>Address:</strong><br>
+                                123 Literary Avenue<br>
+                                New York, NY 10001<br>
+                                United States</p>
+                            </div>
+                            <div class="contact-details">
+                                <p><strong>Phone:</strong> <a href="tel:+15551234567">(555) 123-4567</a></p>
+                                <p><strong>Fax:</strong> (555) 123-4568</p>
+                                <p><strong>Hours:</strong> Monday-Friday, 9:00 AM - 6:00 PM EST</p>
+                            </div>
+                            <div class="office-features">
+                                <h4>Office Features</h4>
+                                <div class="features-list">
+                                    <span><i class="fas fa-wifi"></i> Free Wi-Fi</span>
+                                    <span><i class="fas fa-wheelchair"></i> Wheelchair Accessible</span>
+                                    <span><i class="fas fa-coffee"></i> Visitor Lounge</span>
+                                    <span><i class="fas fa-parking"></i> Parking Available</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Social Media -->
+                <div class="social-media">
+                    <h2>Connect With Us</h2>
+                    <div class="social-card">
+                        <p>Follow us on social media for the latest updates, author news, and behind-the-scenes content.</p>
+                        
+                        <div class="social-links-large">
+                            <a href="#" class="social-link facebook">
+                                <div class="social-icon">
+                                    <i class="fab fa-facebook-f"></i>
+                                </div>
+                                <div class="social-info">
+                                    <h4>Facebook</h4>
+                                    <p>Follow for updates and discussions</p>
+                                    <span>@PrestigePublications</span>
+                                </div>
+                            </a>
+
+                            <a href="#" class="social-link twitter">
+                                <div class="social-icon">
+                                    <i class="fab fa-twitter"></i>
+                                </div>
+                                <div class="social-info">
+                                    <h4>Twitter</h4>
+                                    <p>Real-time news and announcements</p>
+                                    <span>@PrestigePubs</span>
+                                </div>
+                            </a>
+
+                            <a href="#" class="social-link instagram">
+                                <div class="social-icon">
+                                    <i class="fab fa-instagram"></i>
+                                </div>
+                                <div class="social-info">
+                                    <h4>Instagram</h4>
+                                    <p>Visual stories and author features</p>
+                                    <span>@prestigepublications</span>
+                                </div>
+                            </a>
+
+                            <a href="#" class="social-link linkedin">
+                                <div class="social-icon">
+                                    <i class="fab fa-linkedin-in"></i>
+                                </div>
+                                <div class="social-info">
+                                    <h4>LinkedIn</h4>
+                                    <p>Industry news and career opportunities</p>
+                                    <span>Prestige Publications</span>
+                                </div>
+                            </a>
+
+                            <a href="#" class="social-link goodreads">
+                                <div class="social-icon">
+                                    <i class="fab fa-goodreads"></i>
+                                </div>
+                                <div class="social-info">
+                                    <h4>Goodreads</h4>
+                                    <p>Reviews and reading communities</p>
+                                    <span>Prestige Publications</span>
+                                </div>
+                            </a>
+
+                            <a href="#" class="social-link youtube">
+                                <div class="social-icon">
+                                    <i class="fab fa-youtube"></i>
+                                </div>
+                                <div class="social-info">
+                                    <h4>YouTube</h4>
+                                    <p>Author interviews and book trailers</p>
+                                    <span>Prestige Publications</span>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="social-stats">
+                            <div class="stat">
+                                <span class="stat-number">50K+</span>
+                                <span class="stat-label">Followers</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">1M+</span>
+                                <span class="stat-label">Monthly Reach</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">24/7</span>
+                                <span class="stat-label">Active Community</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="contact-faq">
+        <div class="container">
+            <div class="section-header">
+                <h2>Frequently Asked Questions</h2>
+                <p>Quick answers to common contact questions</p>
+            </div>
+
+            <div class="faq-grid">
+                <div class="faq-column">
+                    <div class="faq-item">
+                        <h3>How long does it take to hear back about my manuscript?</h3>
+                        <p>Our submission team aims to respond within 4-6 weeks. During peak periods, response times may be slightly longer. You'll receive an automatic confirmation when we receive your submission.</p>
+                    </div>
+
+                    <div class="faq-item">
+                        <h3>Can I schedule a meeting with an editor?</h3>
+                        <p>Yes, we offer consultation meetings for serious inquiries. Please email editors@prestigepubs.com with details about your project and availability.</p>
+                    </div>
+
+                    <div class="faq-item">
+                        <h3>Do you accept unsolicited manuscripts?</h3>
+                        <p>Yes, we accept unsolicited manuscripts through our online submission system. Please review our submission guidelines before sending your work.</p>
+                    </div>
+                </div>
+
+                <div class="faq-column">
+                    <div class="faq-item">
+                        <h3>How can I get my bookstore to carry your books?</h3>
+                        <p>Bookstores can contact our sales team at orders@prestigepubs.com. We work with all major distributors and can provide marketing materials.</p>
+                    </div>
+
+                    <div class="faq-item">
+                        <h3>Do you offer internships or entry-level positions?</h3>
+                        <p>Yes! We offer internships throughout the year and frequently hire entry-level positions. Check our careers page or email careers@prestigepubs.com.</p>
+                    </div>
+
+                    <div class="faq-item">
+                        <h3>Can I request an author for an event?</h3>
+                        <p>Absolutely! Contact our events team at events@prestigepubs.com with details about your event, and we'll coordinate with the author's availability.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="contact-cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Start Your Publishing Journey?</h2>
+                <p>Whether you're an author with a manuscript or a reader with questions, we're here to help bring great stories to life.</p>
+                <div class="cta-buttons">
+                    <a href="submissions.html" class="btn btn-primary btn-large">
+                        <i class="fas fa-paper-plane"></i> Submit Your Manuscript
+                    </a>
+                    <a href="books.html" class="btn btn-secondary btn-large">
+                        <i class="fas fa-book-open"></i> Browse Our Books
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Prestige Publications</h3>
+                    <p>Bringing exceptional stories to readers worldwide since 1995.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="books.html">Books</a></li>
+                        <li><a href="authors.html">Authors</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Information</h4>
+                    <ul>
+                        <li><a href="submissions.html">Submission Guidelines</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Us</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Literary Ave, New York, NY</p>
+                    <p><i class="fas fa-phone"></i> (555) 123-4567</p>
+                    <p><i class="fas fa-envelope"></i> info@prestigepubs.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Prestige Publications. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="contact.js"></script>
+</body>
+</html>

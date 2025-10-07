@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - Prestige Publications</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="cart.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-brand">
+                    <h2><a href="index.html">Prestige Publications</a></h2>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="books.html">Books</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="submissions.html">For Authors</a></li>
+                    <li><a href="news.html">News & Events</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li class="cart-icon">
+                        <a href="cart.html" class="active">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="cart-count">3</span>
+                        </a>
+                    </li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="header-content">
+                <h1>Shopping Cart</h1>
+                <p>Review your selected books and proceed to checkout</p>
+                <div class="breadcrumb">
+                    <a href="index.html">Home</a>
+                    <i class="fas fa-chevron-right"></i>
+                    <a href="books.html">Books</a>
+                    <i class="fas fa-chevron-right"></i>
+                    <span>Cart</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Section -->
+    <section class="cart-section">
+        <div class="container">
+            <div class="cart-layout">
+                <!-- Cart Items -->
+                <div class="cart-items">
+                    <div class="cart-header">
+                        <h2>Your Books (3 items)</h2>
+                        <button class="btn-clear" id="clearCart">
+                            <i class="fas fa-trash"></i> Clear Cart
+                        </button>
+                    </div>
+
+                    <div class="cart-items-list" id="cartItems">
+                        <!-- Cart items will be loaded here -->
+                    </div>
+
+                    <!-- Empty Cart State -->
+                    <div class="empty-cart" id="emptyCart" style="display: none;">
+                        <div class="empty-cart-content">
+                            <i class="fas fa-shopping-cart"></i>
+                            <h3>Your cart is empty</h3>
+                            <p>Discover our amazing collection of books and add some to your cart!</p>
+                            <a href="books.html" class="btn btn-primary">
+                                <i class="fas fa-book-open"></i> Browse Books
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Order Summary -->
+                <div class="order-summary">
+                    <div class="summary-card">
+                        <h3>Order Summary</h3>
+                        
+                        <div class="summary-details">
+                            <div class="summary-row">
+                                <span>Subtotal (3 items)</span>
+                                <span id="subtotal">$74.97</span>
+                            </div>
+                            <div class="summary-row">
+                                <span>Shipping</span>
+                                <span id="shipping">$4.99</span>
+                            </div>
+                            <div class="summary-row">
+                                <span>Tax</span>
+                                <span id="tax">$6.00</span>
+                            </div>
+                            <div class="summary-row discount-row">
+                                <span>
+                                    Discount
+                                    <span class="discount-code">SUMMER10</span>
+                                </span>
+                                <span class="discount-amount">-$7.50</span>
+                            </div>
+                            <div class="summary-divider"></div>
+                            <div class="summary-row total-row">
+                                <span><strong>Total</strong></span>
+                                <span><strong id="total">$78.46</strong></span>
+                            </div>
+                        </div>
+
+                        <!-- Discount Code -->
+                        <div class="discount-section">
+                            <div class="discount-input">
+                                <input type="text" id="discountCode" placeholder="Enter discount code">
+                                <button id="applyDiscount" class="btn btn-outline">Apply</button>
+                            </div>
+                            <div class="available-codes">
+                                <p>Available codes: <strong>SUMMER10</strong> (10% off), <strong>WELCOME15</strong> (15% off first order)</p>
+                            </div>
+                        </div>
+
+                        <!-- Checkout Button -->
+                        <button class="btn btn-primary btn-checkout" id="checkoutBtn">
+                            <i class="fas fa-lock"></i> Proceed to Checkout
+                        </button>
+
+                        <!-- Security Badges -->
+                        <div class="security-badges">
+                            <div class="badge">
+                                <i class="fas fa-shield-alt"></i>
+                                <span>Secure Checkout</span>
+                            </div>
+                            <div class="badge">
+                                <i class="fas fa-lock"></i>
+                                <span>SSL Encrypted</span>
+                            </div>
+                            <div class="badge">
+                                <i class="fas fa-credit-card"></i>
+                                <span>Multiple Payments</span>
+                            </div>
+                        </div>
+
+                        <!-- Trust Indicators -->
+                        <div class="trust-indicators">
+                            <div class="trust-item">
+                                <i class="fas fa-shipping-fast"></i>
+                                <div>
+                                    <strong>Free Shipping</strong>
+                                    <span>On orders over $50</span>
+                                </div>
+                            </div>
+                            <div class="trust-item">
+                                <i class="fas fa-undo"></i>
+                                <div>
+                                    <strong>Easy Returns</strong>
+                                    <span>30-day return policy</span>
+                                </div>
+                            </div>
+                            <div class="trust-item">
+                                <i class="fas fa-headset"></i>
+                                <div>
+                                    <strong>Customer Support</strong>
+                                    <span>24/7 available</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Recommended Books -->
+                    <div class="recommended-books">
+                        <h4>You Might Also Like</h4>
+                        <div class="recommended-list">
+                            <div class="recommended-book">
+                                <img src="https://via.placeholder.com/60x80/3498db/ffffff?text=Book+1" alt="Recommended Book">
+                                <div class="book-info">
+                                    <h5>Ocean's Memory</h5>
+                                    <p class="book-author">Lisa Wang</p>
+                                    <p class="book-price">$23.99</p>
+                                </div>
+                                <button class="btn-add" data-book-id="10">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                            </div>
+                            <div class="recommended-book">
+                                <img src="https://via.placeholder.com/60x80/e74c3c/ffffff?text=Book+2" alt="Recommended Book">
+                                <div class="book-info">
+                                    <h5>The Last Diplomat</h5>
+                                    <p class="book-author">Sarah Johnson</p>
+                                    <p class="book-price">$22.99</p>
+                                </div>
+                                <button class="btn-add" data-book-id="9">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shipping Information -->
+    <section class="shipping-info">
+        <div class="container">
+            <div class="info-grid">
+                <div class="info-card">
+                    <div class="info-icon">
+                        <i class="fas fa-shipping-fast"></i>
+                    </div>
+                    <div class="info-content">
+                        <h4>Free Shipping</h4>
+                        <p>Free standard shipping on orders over $50. Express options available.</p>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">
+                        <i class="fas fa-undo"></i>
+                    </div>
+                    <div class="info-content">
+                        <h4>Easy Returns</h4>
+                        <p>30-day return policy. No questions asked for damaged books.</p>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="info-content">
+                        <h4>Secure Payment</h4>
+                        <p>Your payment information is protected with 256-bit SSL encryption.</p>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">
+                        <i class="fas fa-gift"></i>
+                    </div>
+                    <div class="info-content">
+                        <h4>Gift Wrapping</h4>
+                        <p>Free gift wrapping and personalized message available.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Prestige Publications</h3>
+                    <p>Bringing exceptional stories to readers worldwide since 1995.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="books.html">Books</a></li>
+                        <li><a href="authors.html">Authors</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Information</h4>
+                    <ul>
+                        <li><a href="submissions.html">Submission Guidelines</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Us</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Literary Ave, New York, NY</p>
+                    <p><i class="fas fa-phone"></i> (555) 123-4567</p>
+                    <p><i class="fas fa-envelope"></i> info@prestigepubs.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Prestige Publications. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="cart.js"></script>
+</body>
+</html>
